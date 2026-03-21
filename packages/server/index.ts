@@ -8,13 +8,13 @@ const app = express();
 const port = process.env.PORT || 3000;
 
 app.get('/', (req: Request, res: Response) => {
-    res.send('Hello world!');
-})
+  res.send('Hello world!');
+});
 
 app.get('/api/data', (req: Request, res: Response) => {
-    res.json({ message: 'This is some data from the server.' });
-})
+  res.json({ message: 'This is some data from the server.' });
+});
 
 app.listen(port, () => {
-    console.log(`Server is running on port ${port}`);
-})
+  console.log(`Server is running on port ${port}`);
+});

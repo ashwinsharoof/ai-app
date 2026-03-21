@@ -1,1 +1,16 @@
-console.log("Hello via Bun!");
+import conccurently from 'concurrently';
+
+conccurently([
+  {
+    name: 'server',
+    command: 'bun run dev',
+    cwd: 'packages/server',
+    prefixColor: 'blue',
+  },
+  {
+    name: 'client',
+    command: 'bun run dev',
+    cwd: 'packages/client',
+    prefixColor: 'green',
+  },
+]);

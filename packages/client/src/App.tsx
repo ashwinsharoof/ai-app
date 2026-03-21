@@ -1,21 +1,22 @@
-import { useEffect, useState } from 'react'
-import './App.css'
+import { useEffect, useState } from 'react';
+import './App.css';
 
 function App() {
-  const [message, setMessage] = useState('')
+  const [message, setMessage] = useState('');
 
   useEffect(() => {
     fetch('api/data')
-      .then(response => response.json())
-      .then(data => {
-        setMessage(data.message)
-      })
-  },[])
+      .then((response) => response.json())
+      .then((data) => {
+        setMessage(data.message);
+      });
+  }, []);
   return (
     <>
-    <h1>{message}</h1>
+      <p className="font-bold p-2">{message}</p>
+      <button className="bg-blue-500 text-white p-2 rounded">Click me</button>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
