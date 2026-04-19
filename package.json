@@ -5,8 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "bun run dev",
-    "format": "prettier --write .",
-    "prepare": "husky"
+    "format": "prettier --write ."
   },
   "devDependencies": {
     "@types/bun": "latest",
